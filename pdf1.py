@@ -36,7 +36,7 @@ if x == '0':
     p = check()
 else:
     print("Ok")
-    p = []   # ✅ IMPORTANT
+    p = []   
 
 
 a = int(input("Enter 1 to see headings, 0 to skip: "))
@@ -48,6 +48,6 @@ else:
 
 full = int(input("Enter 1 to see full PDF, 0 to skip: "))
 if full == 1:
-    fullp(p)   # ✅ correct function call
+    fullp(p)  
 else:
     print("Ok")
